@@ -1,2 +1,15 @@
-# bijnor-desi-ghee-website
-Business website for Bijnor Desi Ghee built using Hostinger Website Builder
+# Bijnor Desi Ghee Website
+
+🌐 Live Website: https://bijnordesighee.in/
+
+## About
+Business website created using Hostinger Website Builder.
+
+## Features
+- Responsive Design
+- Product Showcase
+- Contact Form
+- SEO Optimized
+
+## Live Demo
+https://bijnordesighee.in/
